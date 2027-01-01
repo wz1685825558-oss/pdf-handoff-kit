@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-handoff-kit"
+version = "0.1.0"
+description = "Local-first, page-addressable PDF context packaging and citation auditing for AI handoffs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pypdf>=5,<7"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["pdf", "markdown", "citations", "ai", "context"]
+
+[project.scripts]
+pdf-handoff = "pdf_handoff.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pdf_handoff*"]
